@@ -1,5 +1,7 @@
 ![release](https://img.shields.io/github/v/release/asteroidlordfr/VPlayer) ![downloads](https://img.shields.io/github/downloads/asteroidlordfr/VPlayer/total) ![stars](https://img.shields.io/github/stars/asteroidlordfr/VPlayer)
 
+**VPlayer is archived and no longer recieving updates, thanks to everyone for downloading and supporting the project <3**
+
 # 🎹 VPlayer
 A simple, open-sourced Virtual Piano autoplayer which you can use for sites or games like Roblox.
 ![screenshot](Resources/example.gif)
